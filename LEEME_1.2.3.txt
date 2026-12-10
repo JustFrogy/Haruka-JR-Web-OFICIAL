@@ -1,0 +1,1 @@
+Sube los archivos HTML y style.css a la raiz del repositorio. No reemplaces banners.json, app.js ni .github. Ctrl+F5 para refrescar. Parche basado en Fase 1.2.2.
