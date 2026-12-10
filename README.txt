@@ -1,5 +1,2 @@
-Haruka JR Web 1.1 — The Laws
-Sube los archivos del ZIP a la raíz de main, reemplazando los existentes. Conserva .github/workflows y la configuración de Pages. Comprueba Actions.
-Soporte configurado; invitación retirada. Revisa los textos legales antes de publicar: falta confirmar duración de Snipe, retención de logs, copias de seguridad y procedimiento real de eliminación. Esta versión parte del ZIP 1.0, no de una copia del repositorio en vivo.
-
-Fase 1.2: subir archivos a main sin eliminar .github. Catalogo inicial basado en comandos conocidos; verificar permisos, argumentos y alias contra el bot real.
+Sube los archivos de esta carpeta a la raiz de Haruka-JR-Web-OFICIAL. Conserva .github. No subas archivos del bot. El catalogo se extrajo estaticamente; permisos personalizados pueden cambiar. Banners requieren instalar el conector separado. No hay campaña narrativa confirmada.
+Fase 1.2.2: 183 comandos públicos del catálogo previo, revisados con el parche Beta 1.12.1.10. Los permisos particulares de cada servidor no se publican.
