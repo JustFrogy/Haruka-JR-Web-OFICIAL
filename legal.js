@@ -1,0 +1,1 @@
+const root=document.documentElement;try{root.dataset.theme=localStorage.getItem('haruka-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{root.dataset.theme='light'}document.getElementById('theme').onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('haruka-theme',root.dataset.theme)}catch{}};
