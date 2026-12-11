@@ -1,0 +1,1 @@
+document.querySelectorAll('.dash-nav button[data-panel]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.dash-nav button[data-panel]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));document.querySelectorAll('.dash-panel').forEach(panel=>panel.hidden=panel.id!==button.dataset.panel)}));

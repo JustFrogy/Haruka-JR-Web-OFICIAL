@@ -1,0 +1,1 @@
+Instalar sobre Fase 1.2.6. Subir los archivos a la raiz del repositorio. No borrar banners.json, banners/, scripts existentes ni .github. Esta fase solo incluye interfaz navegable; OAuth2, permisos, guardado y sincronizacion requieren backend. No modificar el bot. Si hay cambios locales en HTML, integrar solo el enlace Dashboard y CSS en lugar de reemplazar esos HTML.
