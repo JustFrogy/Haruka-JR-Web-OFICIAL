@@ -1,0 +1,1 @@
+Sube los cinco archivos a la raiz del repositorio. No reemplaces banners.json ni la carpeta banners/ ni .github. No requiere cambios en el bot. Recarga con Ctrl+F5.
