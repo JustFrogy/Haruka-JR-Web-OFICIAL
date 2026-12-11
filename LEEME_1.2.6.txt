@@ -1,0 +1,2 @@
+Haruka JR Web 1.2.6 - Doki Astral
+Sube los archivos de este ZIP a la raiz del repositorio y reemplaza los HTML incluidos. No borres otros archivos. Conserva app.js, style.css, wish.css, banners.js y los datos de comandos y banners. Los recursos originales provienen de la biblioteca Doki Astral. No se modifican los scripts de sincronizacion. Las paginas legales quedan intactas.
